@@ -2,7 +2,7 @@
 
 <p align="center"><strong>Software Engineer</strong></p>
 
-<p align="center">Computer Science Graduate · Ain Shams University · Honors, 3.8/4.0 GPA</p>
+<p align="center">Computer Science Graduate · Ain Shams University </p>
 
 <p align="center">Exploring Technology | Problem Solver | LEGO Collector</p>
 
@@ -51,7 +51,7 @@ Passionate about software engineering, building reliable systems and figuring ou
 
 ### Currently Exploring
 
-- Microservices Architecture & Distributed Systems
+- Microservices Architecture 
 - Redis & Caching
 - Spring AI & LLM Integration
 - System Design
